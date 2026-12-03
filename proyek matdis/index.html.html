@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Teori Peluang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎲 Simulasi Lempar Koin</h1>
+        <p class="subjudul">Penerapan Teori Peluang — Matematika Diskrit</p>
+
+        <div class="koin" id="koin">
+            <div class="sisi muka">MUKA</div>
+            <div class="sisi belakang">BELAKANG</div>
+        </div>
+
+        <div class="tombol">
+            <button onclick="lemparSekali()">🔄 Lempar Sekali</button>
+            <button onclick="lemparBanyak(10)">10 Kali</button>
+            <button onclick="lemparBanyak(100)">100 Kali</button>
+            <button onclick="lemparBanyak(1000)">1.000 Kali</button>
+            <button onclick="reset()">🔃 Reset</button>
+        </div>
+
+        <div class="hasil">
+            <h3>📊 Hasil Simulasi</h3>
+            <p>Jumlah Percobaan: <span id="total">0</span></p>
+            <p>Muka: <span id="jumMuka">0</span> (<span id="persenMuka">0</span>%)</p>
+            <p>Belakang: <span id="jumBelakang">0</span> (<span id="persenBelakang">0</span>%)</p>
+            <p class="rumus">Peluang Teoretis: Muka = 50% | Belakang = 50%</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
