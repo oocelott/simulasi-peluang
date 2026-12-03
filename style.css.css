@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {
+    color: #0077b6;
+    margin-bottom: 10px;
+}
+
+.subjudul {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.koin {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 30px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.5s ease-out;
+}
+
+.sisi {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+    border: 4px solid #f59e0b;
+    backface-visibility: hidden;
+}
+
+.muka {
+    background: linear-gradient(45deg, #fcd34d, #f59e0b);
+    color: #78350f;
+}
+
+.belakang {
+    background: linear-gradient(45deg, #9ca3af, #4b5563);
+    color: white;
+    transform: rotateY(180deg);
+}
+
+.tombol button {
+    background: #0077b6;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.tombol button:hover {
+    background: #005f8f;
+}
+
+.hasil {
+    margin-top: 30px;
+    text-align: left;
+    background: #f0f9ff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.hasil h3 {
+    text-align: center;
+    color: #0077b6;
+    margin-bottom: 15px;
+}
+
+.hasil p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.rumus {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #0077b6;
+    text-align: center;
+}
